@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Mateen Aftab monogram favicon">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1026" />
+      <stop offset="100%" stop-color="#050816" />
+    </linearGradient>
+    <linearGradient id="strokeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+  </defs>
+
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#bgGrad)" stroke="url(#strokeGrad)" stroke-width="3" />
+  <text x="32" y="40" text-anchor="middle" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="24" font-weight="700" letter-spacing="-1" fill="#f1f5f9">MA</text>
+  <circle cx="50" cy="48" r="4" fill="#22d3ee" />
+</svg>

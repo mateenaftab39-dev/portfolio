@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Primary SEO Metadata -->
+  <title>Mateen Aftab | MCA Student, Web Developer &amp; Freelancer</title>
+  <meta
+    name="description"
+    content="Portfolio of Mateen Aftab — an MCA student, freelance web developer, and technology enthusiast building modern business websites, full-stack applications, and practical digital solutions."
+  />
+  <meta
+    name="keywords"
+    content="Mateen Aftab, Web Developer, Freelance Web Developer, MCA Student, FastAPI, Supabase, JavaScript, Portfolio"
+  />
+  <meta name="author" content="Mateen Aftab" />
+  <meta name="theme-color" content="#050816" />
+
+  <!-- Open Graph / Social Preview Metadata (Update og:url and og:image after Netlify deployment) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mateen Aftab | Web Developer &amp; Digital Builder" />
+  <meta
+    property="og:description"
+    content="Turning ideas into digital experiences. Explore live client work, web applications, and freelance services by Mateen Aftab."
+  />
+  <meta property="og:image" content="assets/mateen-photo.jpg" />
+
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mateen Aftab | Web Developer &amp; Digital Builder" />
+  <meta
+    name="twitter:description"
+    content="MCA student and freelance web developer building responsive business websites and practical software solutions."
+  />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Google Fonts: Space Grotesk (Display), Inter (Body), JetBrains Mono (Code/Tags) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle ambient background layers (pure CSS gradients & grid) -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="glow-orb glow-orb--purple"></div>
+    <div class="glow-orb glow-orb--cyan"></div>
+  </div>
+
+  <!-- Optional subtle custom cursor glow (managed cleanly by script.js, hidden on touch devices) -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Skip link for keyboard accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- =====================================================================
+       NAVIGATION BAR
+       ===================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <!-- Brand Wordmark -->
+      <a href="#home" class="brand" aria-label="Mateen Aftab Home">
+        <span class="brand__mark" aria-hidden="true">MA</span>
+        <span class="brand__text">Mateen Aftab<span class="brand__dot">.</span></span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#timeline" class="nav-link">Education</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#contact" class="nav-link nav-link--cta">Contact</a>
+      </nav>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileMenu"
+      >
+        <span class="menu-toggle__line"></span>
+        <span class="menu-toggle__line"></span>
+        <span class="menu-toggle__line"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <nav class="mobile-menu__nav" aria-label="Mobile navigation">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#timeline" class="mobile-link">Education &amp; Internship</a>
+        <a href="#services" class="mobile-link">Services</a>
+        <a href="#approach" class="mobile-link">My Approach</a>
+        <a href="#contact" class="mobile-link mobile-link--cta">Let's Connect</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       MAIN CONTENT
+       ===================================================================== -->
+  <main id="main-content">
+
+    <!-- ===================================================================
+         1. HERO SECTION
+         Left: Introduction + Dual CTAs (Clients & Recruiters)
+         Right: Real Portrait (primary identity) + Robot Assistant (secondary)
+         =================================================================== -->
+    <section class="hero section" id="home">
+      <div class="container hero__grid">
+        <!-- Left Column: Intro & CTAs -->
+        <div class="hero__content reveal">
+          <div class="availability-badge">
+            <span class="availability-badge__dot" aria-hidden="true"></span>
+            <span>Open to freelance projects and career opportunities</span>
+          </div>
+
+          <h1 class="hero__title">
+            Turning Ideas Into <span class="gradient-text">Digital Experiences.</span>
+          </h1>
+
+          <p class="hero__subtitle">
+            I'm <strong>Mateen Aftab</strong> — an MCA student and freelance web developer
+            passionate about building modern websites, full-stack web applications, and
+            practical technology solutions.
+          </p>
+
+          <!-- Dual CTA Paths: Clients ("Work With Me") & Recruiters ("Explore My Projects") -->
+          <div class="hero__actions">
+            <a href="#contact" class="btn btn--primary">
+              <span>Work With Me</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#projects" class="btn btn--secondary">
+              <span>Explore My Projects</span>
+            </a>
+          </div>
+
+          <!-- Quick Role Summary Strip -->
+          <div class="hero__roles" aria-label="Roles">
+            <span class="role-tag">MCA Student</span>
+            <span class="role-sep" aria-hidden="true">•</span>
+            <span class="role-tag">Web Developer</span>
+            <span class="role-sep" aria-hidden="true">•</span>
+            <span class="role-tag">Tech Enthusiast</span>
+          </div>
+        </div>
+
+        <!-- Right Column: Real Portrait + Secondary Robot Assistant -->
+        <div class="hero__visual reveal reveal--delay-1">
+          <div class="portrait-stage">
+            <!-- Primary Identity: Mateen's Real Uploaded Photograph -->
+            <div class="portrait-frame">
+              <div class="portrait-frame__glow" aria-hidden="true"></div>
+              <img
+                src="assets/mateen-photo.jpg"
+                alt="Portrait of Mateen Aftab, MCA student and web developer"
+                class="portrait-frame__img"
+                width="460"
+                height="575"
+                loading="eager"
+                decoding="async"
+              />
+              <div class="portrait-frame__caption">
+                <span class="caption__name">Mateen Aftab</span>
+                <span class="caption__role">Developer &amp; Builder</span>
+              </div>
+            </div>
+
+            <!-- Secondary Brand Character: Friendly Futuristic Robot Assistant -->
+            <div class="robot-companion" id="robotCompanion" aria-label="Mateen's digital assistant mascot">
+              <div class="robot-bubble" role="status">
+                Hey! I'm Mateen's digital assistant. Let's build something amazing.
+              </div>
+              <div class="robot-avatar">
+                <img
+                  src="assets/robot.svg"
+                  alt="Friendly futuristic robot assistant"
+                  class="robot-avatar__img"
+                  width="120"
+                  height="120"
+                  loading="eager"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Scroll Indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About Me section">
+        <span class="scroll-indicator__mouse" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ===================================================================
+         2. ABOUT ME
+         =================================================================== -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / About Me</span>
+          <h2 class="section-title">Building practical web solutions with clarity &amp; craft.</h2>
+        </div>
+
+        <div class="about__grid">
+          <div class="glass-card about__narrative reveal">
+            <p>
+              I am <strong>Mateen Aftab</strong>, a Master of Computer Applications (MCA) student
+              and freelance web developer focused on turning real-world requirements into clean,
+              responsive, and reliable digital products.
+            </p>
+            <p>
+              My development journey centers on understanding how software solves everyday
+              problems — from crafting a live business website for a travel and taxi service
+              to building structured web platforms backed by Python APIs, relational databases,
+              and automated spreadsheet workflows.
+            </p>
+            <p>
+              I welcome both <strong>freelance business projects</strong> and
+              <strong>career opportunities</strong> where I can contribute clean frontend
+              implementation, practical backend thinking, and a strong willingness to keep learning.
+            </p>
+          </div>
+
+          <div class="about__highlights reveal reveal--delay-1">
+            <div class="glass-card highlight-card">
+              <div class="highlight-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3 class="highlight-card__title">Core Focus</h3>
+                <p class="highlight-card__text">
+                  Software Development, Responsive Web Design, and Full-Stack Web Applications.
+                </p>
+              </div>
+            </div>
+
+            <div class="glass-card highlight-card">
+              <div class="highlight-card__icon highlight-card__icon--cyan" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="3"></circle>
+                  <path d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="highlight-card__title">Emerging Interests</h3>
+                <p class="highlight-card__text">
+                  Artificial Intelligence, Internet of Things (IoT), Automation, and practical tech tools.
+                </p>
+              </div>
+            </div>
+
+            <div class="glass-card highlight-card">
+              <div class="highlight-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="highlight-card__title">Availability</h3>
+                <p class="highlight-card__text">
+                  Open to freelance website development, collaborative builds, and suitable career roles.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. SKILLS & TECHNOLOGIES
+         Honest presentation without fabricated proficiency bars/ratings
+         =================================================================== -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Technical Toolkit</span>
+          <h2 class="section-title">Technologies I work with.</h2>
+          <p class="section-desc">
+            A practical stack focused on clean web interfaces, backend APIs, structured data, and modern deployment workflows.
+          </p>
+        </div>
+
+        <div class="skills__grid">
+          <!-- Frontend -->
+          <article class="glass-card skill-group reveal">
+            <div class="skill-group__header">
+              <span class="skill-group__tag">Frontend</span>
+              <h3 class="skill-group__title">Web Interfaces</h3>
+            </div>
+            <p class="skill-group__desc">
+              Building semantic, mobile-first, and accessible user interfaces without unnecessary bloat.
+            </p>
+            <ul class="tech-list">
+              <li class="tech-pill">HTML5</li>
+              <li class="tech-pill">CSS3</li>
+              <li class="tech-pill">JavaScript</li>
+              <li class="tech-pill">Responsive Design</li>
+            </ul>
+          </article>
+
+          <!-- Backend & Data -->
+          <article class="glass-card skill-group reveal reveal--delay-1">
+            <div class="skill-group__header">
+              <span class="skill-group__tag skill-group__tag--cyan">Backend &amp; Data</span>
+              <h3 class="skill-group__title">APIs &amp; Databases</h3>
+            </div>
+            <p class="skill-group__desc">
+              Connecting interfaces to structured data models, REST APIs, and workflow automation.
+            </p>
+            <ul class="tech-list">
+              <li class="tech-pill">Python</li>
+              <li class="tech-pill">FastAPI</li>
+              <li class="tech-pill">Supabase</li>
+              <li class="tech-pill">Database Concepts</li>
+            </ul>
+          </article>
+
+          <!-- Deployment & Tools -->
+          <article class="glass-card skill-group reveal reveal--delay-2">
+            <div class="skill-group__header">
+              <span class="skill-group__tag">Workflow</span>
+              <h3 class="skill-group__title">Tools &amp; Deployment</h3>
+            </div>
+            <p class="skill-group__desc">
+              Version control, static hosting, and lightweight spreadsheet-backed automation tools.
+            </p>
+            <ul class="tech-list">
+              <li class="tech-pill">GitHub</li>
+              <li class="tech-pill">Netlify</li>
+              <li class="tech-pill">Google Apps Script</li>
+              <li class="tech-pill">Google Sheets</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. FEATURED PROJECTS
+         =================================================================== -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / Featured Work</span>
+          <h2 class="section-title">Selected projects &amp; builds.</h2>
+          <p class="section-desc">
+            Real client delivery alongside academic and practical web application projects.
+          </p>
+        </div>
+
+        <div class="projects__grid">
+          <!-- Project 1: Royal Trip Zone (Live Client Website) -->
+          <article class="glass-card project-card project-card--featured reveal">
+            <div class="project-card__top">
+              <span class="status-badge status-badge--live">
+                <span class="status-badge__dot" aria-hidden="true"></span>
+                Live Client Website
+              </span>
+              <span class="project-card__index">01</span>
+            </div>
+
+            <h3 class="project-card__title">Royal Trip Zone</h3>
+            <p class="project-card__subtitle">Real Business Website — Travel &amp; Taxi Service</p>
+
+            <p class="project-card__desc">
+              A professional, mobile-responsive business website built for a real travel and taxi
+              service. Designed to showcase fleet vehicles, highlight destination pages, and drive
+              direct customer enquiries via WhatsApp.
+            </p>
+
+            <ul class="project-card__features">
+              <li>Vehicle showcases &amp; destination pages</li>
+              <li>Responsive layout across mobile, tablet, and desktop</li>
+              <li>Direct WhatsApp enquiry workflow</li>
+            </ul>
+
+            <div class="project-card__footer">
+              <ul class="tech-list tech-list--compact">
+                <li class="tech-pill">HTML</li>
+                <li class="tech-pill">CSS</li>
+                <li class="tech-pill">JavaScript</li>
+                <li class="tech-pill">GitHub</li>
+                <li class="tech-pill">Netlify</li>
+              </ul>
+
+              <div class="project-card__links">
+                <a
+                  href="https://royaltripzone.in"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--primary btn--sm"
+                >
+                  <span>Visit Live Site</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: CampusVoice -->
+          <article class="glass-card project-card reveal reveal--delay-1">
+            <div class="project-card__top">
+              <span class="status-badge">Full-Stack Web App</span>
+              <span class="project-card__index">02</span>
+            </div>
+
+            <h3 class="project-card__title">CampusVoice</h3>
+            <p class="project-card__subtitle">Anonymous Student Feedback Management Platform</p>
+
+            <p class="project-card__desc">
+              A structured feedback platform built to streamline anonymous student feedback
+              submission, faculty oversight, and administrative moderation using a FastAPI backend
+              and Supabase database.
+            </p>
+
+            <ul class="project-card__features">
+              <li>Student feedback submission workflow</li>
+              <li>Professor portal &amp; faculty assignments</li>
+              <li>Admin dashboard &amp; feedback moderation</li>
+            </ul>
+
+            <div class="project-card__footer">
+              <ul class="tech-list tech-list--compact">
+                <li class="tech-pill">HTML</li>
+                <li class="tech-pill">CSS</li>
+                <li class="tech-pill">JavaScript</li>
+                <li class="tech-pill">Python FastAPI</li>
+                <li class="tech-pill">Supabase</li>
+              </ul>
+
+              <div class="project-card__links">
+                <a href="#contact" class="project-text-link">
+                  <span>Request Walkthrough</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: CR Election Portal -->
+          <article class="glass-card project-card reveal reveal--delay-2">
+            <div class="project-card__top">
+              <span class="status-badge">Automation &amp; Web Portal</span>
+              <span class="project-card__index">03</span>
+            </div>
+
+            <h3 class="project-card__title">CR Election Portal</h3>
+            <p class="project-card__subtitle">Student Election Voting Portal</p>
+
+            <p class="project-card__desc">
+              A lightweight digital voting portal designed to simplify class representative
+              elections with structured candidate profiles, voter registration, and spreadsheet-backed
+              administration.
+            </p>
+
+            <ul class="project-card__features">
+              <li>Candidate presentation &amp; voter registration</li>
+              <li>Structured voting workflow</li>
+              <li>Election administration via Google Sheets</li>
+            </ul>
+
+            <div class="project-card__footer">
+              <ul class="tech-list tech-list--compact">
+                <li class="tech-pill">Google Apps Script</li>
+                <li class="tech-pill">Google Sheets</li>
+              </ul>
+
+              <div class="project-card__links">
+                <a href="#contact" class="project-text-link">
+                  <span>Request Walkthrough</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. EDUCATION & INTERNSHIP TIMELINE
+         Strictly accurate: no unconfirmed institutions, providers, or dates
+         =================================================================== -->
+    <section class="timeline-section section" id="timeline">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Background</span>
+          <h2 class="section-title">Education &amp; internship.</h2>
+          <p class="section-desc">
+            Academic foundation paired with practical virtual internship experience.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Current Education -->
+          <div class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="glass-card timeline__card">
+              <span class="timeline__label">Current Education</span>
+              <h3 class="timeline__title">Master of Computer Applications (MCA)</h3>
+              <p class="timeline__text">
+                Deepening knowledge in software engineering, web application architecture,
+                database systems, and practical problem-solving.
+              </p>
+            </div>
+          </div>
+
+          <!-- Internship -->
+          <div class="timeline__item reveal reveal--delay-1">
+            <div class="timeline__marker timeline__marker--cyan" aria-hidden="true"></div>
+            <div class="glass-card timeline__card">
+              <span class="timeline__label timeline__label--cyan">Virtual Internship</span>
+              <h3 class="timeline__title">Genarative Ai for Analytics </h3>
+              <p class="timeline__text">
+                Completed a virtual internship exploring digital marketing fundamentals and
+                applied artificial intelligence workflows.
+              </p>
+            </div>
+          </div>
+
+          <!-- Previous Education -->
+          <div class="timeline__item reveal reveal--delay-2">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="glass-card timeline__card">
+              <span class="timeline__label">Previous Education</span>
+              <h3 class="timeline__title">Bachelor of Computer Applications (BCA)</h3>
+              <p class="timeline__text">
+                Built foundational skills in computer science, programming logic, web development,
+                and relational database concepts.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. FREELANCE SERVICES
+         Separated clearly from education and project experience
+         =================================================================== -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / Services</span>
+          <h2 class="section-title">How I can help your business.</h2>
+          <p class="section-desc">
+            Clean, responsive, and reliable web development tailored for small businesses, professionals, and growing teams.
+          </p>
+        </div>
+
+        <div class="services__grid">
+          <article class="glass-card service-card reveal">
+            <span class="service-card__num">01</span>
+            <h3 class="service-card__title">Business Websites</h3>
+            <p class="service-card__text">
+              Complete company websites designed to present your services clearly, build trust, and turn visitors into enquiries.
+            </p>
+          </article>
+
+          <article class="glass-card service-card reveal reveal--delay-1">
+            <span class="service-card__num">02</span>
+            <h3 class="service-card__title">Responsive Website Design</h3>
+            <p class="service-card__text">
+              Mobile-first layouts engineered to look sharp and function smoothly on phones, tablets, and desktop screens.
+            </p>
+          </article>
+
+          <article class="glass-card service-card reveal reveal--delay-2">
+            <span class="service-card__num">03</span>
+            <h3 class="service-card__title">Portfolio Websites</h3>
+            <p class="service-card__text">
+              Custom personal brand websites for developers, designers, and professionals who want to stand out online.
+            </p>
+          </article>
+
+          <article class="glass-card service-card reveal">
+            <span class="service-card__num">04</span>
+            <h3 class="service-card__title">Landing Pages</h3>
+            <p class="service-card__text">
+              Focused single-page websites crafted for product launches, services, and direct WhatsApp or email conversions.
+            </p>
+          </article>
+
+          <article class="glass-card service-card reveal reveal--delay-1">
+            <span class="service-card__num">05</span>
+            <h3 class="service-card__title">Custom Admin Dashboards</h3>
+            <p class="service-card__text">
+              Practical web interfaces for managing records, feedback, or internal workflows using structured backends.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. MY APPROACH
+         =================================================================== -->
+    <section class="approach section" id="approach">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">06 / Process</span>
+          <h2 class="section-title">My approach to every project.</h2>
+        </div>
+
+        <ol class="approach__grid">
+          <li class="glass-card step-card reveal">
+            <span class="step-card__num">01</span>
+            <h3 class="step-card__title">Understand</h3>
+            <p class="step-card__text">Clarify your goals, audience, and core requirements before writing any code.</p>
+          </li>
+          <li class="glass-card step-card reveal reveal--delay-1">
+            <span class="step-card__num">02</span>
+            <h3 class="step-card__title">Plan</h3>
+            <p class="step-card__text">Structure the sitemap, features, and technical stack for a clean build.</p>
+          </li>
+          <li class="glass-card step-card reveal reveal--delay-2">
+            <span class="step-card__num">03</span>
+            <h3 class="step-card__title">Design</h3>
+            <p class="step-card__text">Craft an intuitive, modern, and accessible visual layout across screen sizes.</p>
+          </li>
+          <li class="glass-card step-card reveal">
+            <span class="step-card__num">04</span>
+            <h3 class="step-card__title">Develop</h3>
+            <p class="step-card__text">Write clean, maintainable code with smooth interactions and fast loading.</p>
+          </li>
+          <li class="glass-card step-card reveal reveal--delay-1">
+            <span class="step-card__num">05</span>
+            <h3 class="step-card__title">Test</h3>
+            <p class="step-card__text">Verify responsiveness, accessibility, links, and usability on multiple devices.</p>
+          </li>
+          <li class="glass-card step-card reveal reveal--delay-2">
+            <span class="step-card__num">06</span>
+            <h3 class="step-card__title">Deploy</h3>
+            <p class="step-card__text">Launch smoothly on Netlify or your preferred hosting, ready for custom domains.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         8. CONTACT SECTION
+         Transparent configurable placeholders (no fake working links)
+         =================================================================== -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="glass-card contact-panel reveal">
+          <div class="contact-panel__content">
+            <span class="section-eyebrow">07 / Let's Connect</span>
+            <h2 class="section-title">Have a project or opportunity in mind?</h2>
+            <p class="section-desc">
+              Whether you're a business owner looking for a modern website or a recruiter seeking a
+              dedicated MCA student and developer, I'd be glad to hear from you.
+            </p>
+            <p class="contact-note">
+              <strong>Setup note:</strong> Replace the placeholder contact details in
+              <code>script.js</code> (and below) with your live email, WhatsApp number, and social
+              profile URLs before publishing.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <!-- Email Placeholder -->
+            <div class="contact-card" data-contact-type="email">
+              <div class="contact-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </div>
+              <div class="contact-card__body">
+                <span class="contact-card__label">Email</span>
+                <span class="contact-card__value" id="contactEmailText">[YOUR_EMAIL_ADDRESS]</span>
+              </div>
+              <button type="button" class="copy-btn" data-copy-target="email" aria-label="Copy email placeholder">
+                Copy
+              </button>
+            </div>
+
+            <!-- WhatsApp Placeholder -->
+            <div class="contact-card" data-contact-type="whatsapp">
+              <div class="contact-card__icon contact-card__icon--cyan" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+              </div>
+              <div class="contact-card__body">
+                <span class="contact-card__label">WhatsApp</span>
+                <span class="contact-card__value" id="contactWhatsappText">[YOUR_WHATSAPP_NUMBER]</span>
+              </div>
+              <span class="placeholder-tag">Placeholder</span>
+            </div>
+
+            <!-- LinkedIn Placeholder -->
+            <div class="contact-card" data-contact-type="linkedin">
+              <div class="contact-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </div>
+              <div class="contact-card__body">
+                <span class="contact-card__label">LinkedIn</span>
+                <span class="contact-card__value" id="contactLinkedinText">[YOUR_LINKEDIN_URL]</span>
+              </div>
+              <span class="placeholder-tag">Placeholder</span>
+            </div>
+
+            <!-- GitHub Placeholder -->
+            <div class="contact-card" data-contact-type="github">
+              <div class="contact-card__icon contact-card__icon--cyan" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                  <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                </svg>
+              </div>
+              <div class="contact-card__body">
+                <span class="contact-card__label">GitHub</span>
+                <span class="contact-card__value" id="contactGithubText">[YOUR_GITHUB_URL]</span>
+              </div>
+              <span class="placeholder-tag">Placeholder</span>
+            </div>
+
+            <!-- Instagram Placeholder -->
+            <div class="contact-card" data-contact-type="instagram">
+              <div class="contact-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </div>
+              <div class="contact-card__body">
+                <span class="contact-card__label">Instagram</span>
+                <span class="contact-card__value" id="contactInstagramText">[YOUR_INSTAGRAM_URL]</span>
+              </div>
+              <span class="placeholder-tag">Placeholder</span>
+            </div>
+          </div>
+
+          <!-- Toast notification for copy actions -->
+          <div class="toast" id="copyToast" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__credit">Designed &amp; Developed by Mateen Aftab.</p>
+      <p class="footer__copy">&copy; <span id="currentYear">2026</span> All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript -->
+  <script src="script.js" defer></script>
+</body>
+</html>

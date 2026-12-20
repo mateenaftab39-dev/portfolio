@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Friendly futuristic robot assistant">
+  <defs>
+    <linearGradient id="shellGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e294b" />
+      <stop offset="55%" stop-color="#0f1734" />
+      <stop offset="100%" stop-color="#080d20" />
+    </linearGradient>
+    <linearGradient id="visorGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c1d" />
+      <stop offset="100%" stop-color="#131c3d" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  
+  <ellipse cx="80" cy="146" rx="34" ry="6" fill="#06b6d4" opacity="0.22" />
+
+  
+  <line x1="80" y1="22" x2="80" y2="38" stroke="#94a3b8" stroke-width="4" stroke-linecap="round" />
+  <circle cx="80" cy="18" r="7" fill="url(#accentGrad)" filter="url(#softGlow)">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="2.8s" repeatCount="indefinite" />
+  </circle>
+
+  
+  <rect x="22" y="62" width="12" height="28" rx="6" fill="url(#accentGrad)" opacity="0.88" />
+  <rect x="126" y="62" width="12" height="28" rx="6" fill="url(#accentGrad)" opacity="0.88" />
+
+  
+  <rect x="34" y="38" width="92" height="72" rx="24" fill="url(#shellGrad)" stroke="url(#accentGrad)" stroke-width="2.5" />
+
+  
+  <path d="M52 46 Q80 42 108 46" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="3" stroke-linecap="round" />
+
+  
+  <rect x="46" y="52" width="68" height="44" rx="16" fill="url(#visorGrad)" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1.5" />
+
+  
+  <g fill="#22d3ee" filter="url(#softGlow)">
+    <rect x="58" y="66" width="14" height="16" rx="7">
+      <animate attributeName="height" values="16;16;2;16;16" keyTimes="0;0.88;0.91;0.94;1" dur="4.8s" repeatCount="indefinite" />
+      <animate attributeName="y" values="66;66;73;66;66" keyTimes="0;0.88;0.91;0.94;1" dur="4.8s" repeatCount="indefinite" />
+    </rect>
+    <rect x="88" y="66" width="14" height="16" rx="7">
+      <animate attributeName="height" values="16;16;2;16;16" keyTimes="0;0.88;0.91;0.94;1" dur="4.8s" repeatCount="indefinite" />
+      <animate attributeName="y" values="66;66;73;66;66" keyTimes="0;0.88;0.91;0.94;1" dur="4.8s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  
+  <path d="M70 88 Q80 94 90 88" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-linecap="round" />
+
+  
+  <rect x="68" y="110" width="24" height="8" rx="4" fill="#334155" />
+  <path d="M46 122 Q80 116 114 122 L120 138 Q80 144 40 138 Z" fill="url(#shellGrad)" stroke="rgba(148, 163, 184, 0.35)" stroke-width="2" />
+  <circle cx="80" cy="131" r="5" fill="#22d3ee" filter="url(#softGlow)" />
+</svg>
